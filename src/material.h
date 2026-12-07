@@ -23,7 +23,7 @@ class Dielectric : public Material {
   public:
     double ir;
 
-    Dielectric(double index_of_refraction) : ir(index_of_refraction){};
+    Dielectric(double index_of_refraction) : ir(index_of_refraction) {};
 
     virtual bool scatter(const ray &r_in, const hit_record &rec,
                          color &attenuation, ray &scattered) const override {
